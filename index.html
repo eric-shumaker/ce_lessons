@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--<style>
+        body {
+            background-color: lightyellow;
+            color: gray;
+        }
+    </style>-->
+    <link rel="stylesheet" href="./styles.css">
+    <title>Eric's second webpage</title>
+</head>
+
+<body>
+    <header>
+        <h1>My second webpage!</h1>
+        <nav>
+            <a href="https://umich.edu">University of Michigan</a>
+            <a href="https://si.umich.edu">School of Information</a>
+        </nav>
+    </header>
+    <main>
+        <h2>About Me</h2>
+        <p>Hello, my name is <strong>Eric</strong> and this is my <em>second</em> webpage</p>
+        <img alt="Eric Shumaker Portrait" src="./eric_shumaker.jpg" width="50%" />
+        <p><button id="click-button">Click Me!</button></p>
+        <p id="counter">0 clicks!</p>
+    </main>
+    <footer>
+        <p>&copy; Eric Shumaker</p>
+    </footer>
+    <script>
+        let count = 0;
+        const my_btn = document.querySelector("#click-button");
+        const counter = document.querySelector("#counter");
+        my_btn.addEventListener("click", function () {
+            count++;
+            if (count < 12) {
+                counter.innerText = count + " clicks!";
+            } else {
+                counter.innerText = "Okay! Enough with the clicking!";
+            };
+        });
+    </script>
+    <script>
+        const url = new URL('https://blueserver.com:8000/path?type=example#section2');
+        console.log(url.protocol);
+        console.log(url.hostname);
+        console.log(url.port);
+        console.log(url.pathname);
+        console.log(url.search);
+        console.log(url.hash);
+    </script>
+
+</body>
+
+</html>
